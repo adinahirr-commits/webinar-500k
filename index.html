@@ -207,7 +207,18 @@
           <img src="assets/hero-baby-sq.jpg" alt="עדי סומך עם התינוקת" width="600" height="600" fetchpriority="high">
         </figure>
 
-        <p class="sub">בשעה אחת: כמה לשים בחודש לכל ילד כדי שיגיע לחצי מיליון עד גיל 25, איפה, ומאיפה להביא את הכסף.</p>
+        <p class="sub" id="hero-sub2">בשעה אחת: כמה לשים בחודש לכל ילד כדי שיגיע לחצי מיליון עד גיל 25, איפה, ומאיפה להביא את הכסף.</p>
+        <script>
+        // זווית הלידה: רק למי שמגיעה מההודעה בקבוצות (ref=w1512-wa-community). שאר התנועה רואה את הדף הרגיל.
+        (function(){
+          if (new URLSearchParams(location.search).get('ref') !== 'w1512-wa-community') return;
+          var g = document.currentScript.parentNode;
+          var lead = g.querySelector('.lead-in'), h = g.querySelector('h1'), s2 = document.getElementById('hero-sub2');
+          if (lead) lead.textContent = 'לתינוק מכינים עגלה, סלקל ובגדים. ומי מכין לו רשימה לכסף?';
+          if (h) h.innerHTML = 'איך לבנות לילדים גב כלכלי <span class="mark">כבר מהיום הראשון</span>, מהכסף שכבר נכנס לכם הביתה';
+          if (s2) s2.textContent = 'בשעה אחת: כמה לשים בחודש לכל ילד, איפה, ומאיפה להביא את הכסף.';
+        })();
+        </script>
 
 
         <figure class="proof-shot">
