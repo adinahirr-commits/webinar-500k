@@ -1,48 +1,37 @@
 {
- "code": "w1512",
- "date": "2026-12-15",
- "date_str": "15.12",
- "day": "שלישי",
+ "code": "w3012",
+ "date": "2026-12-30",
+ "date_str": "30.12",
+ "day": "רביעי",
  "time": "20:30",
- "page_id": "webinar-1512",
- "thanks_id": "thanks-1512",
- "recording_id": "recording-1512",
- "smoove_list_id": "1190525",
+ "page_id": "webinar-3012",
+ "thanks_id": "thanks-3012",
+ "recording_id": "recording-3012",
+ "smoove_list_id": "",
  "smoove_list_key": "",
- "smoove_list_name": "וובינר 15.12",
- "zoom": "https://us06web.zoom.us/meeting/register/G-02qmWsRlm8zsflZ3VyNQ",
+ "smoove_list_name": "וובינר חצי מליון לכל ילד 30/12/26",
+ "zoom": "https://academy.mominvest.co.il/r/webinar-zoom",
  "zoom_meeting": "28/11: וובינר 15.12 בזום 86431392127, הרשמה G-02qmWsRlm8zsflZ3VyNQ (kit/out/w1512/zoom1512.json)",
  "calendar_template": "https://academy.mominvest.co.il/r/webinar-cal",
  "calendar_event_id": "",
  "whatsapp_group": "https://academy.mominvest.co.il/r/webinar-group",
  "smoove": {
-  "automation_scheduled": "277598 (Draft, 01/11; שכפול של 275984; 5 טריגרי תאריך קבוע על oqa4ggmbjmsf3qjd: 10.11 08:30→55685328 · 12.11 08:30→55685329 · 14.11 20:30→55685330 · 15.11 10:00→55685331 · 15.11 19:30→55685332; בלי צומת ווטסאפ 19:54)",
-  "automation_confirmation": "277597 (Draft, 01/11; שכפול של 275983; טריגר רשימה 1182020 oqa4ggmbemsf3qjd applyOn new → מייל 55685369; בלי ענף ווטסאפ)",
-  "confirmation_email": 55685369,
-  "sequence_emails": [
-   55685328,
-   55685329,
-   55685330,
-   55685331,
-   55685332
-  ],
+  "automation_scheduled": "",
+  "automation_confirmation": "",
+  "confirmation_email": "",
+  "sequence_emails": [],
   "whatsapp_5min_template": "5min 13.10 (09:54) — תבנית 22760 webinar_5min_link, בלי תאריך, לינק /r/webinar-zoom; מפתח oja4idfgjmkbwqg בהקשר 277598, צומת 15.11 19:55 (vip_277598_340100000001_1/2; 01/11)",
-  "previous_cycle": "w2510",
-  "list_keys": {
-   "277597": "oqa4ggmbemsf3qjd",
-   "277598": "oqa4ggmbjmsf3qjd"
-  },
-  "whatsapp_welcome_message": "welcome 15.11 (20:00) — תבנית 22749 webinar_welcome, פרמטרים 15/11 + 20:00; מפתח oea4qdfgjmpbiqg בהקשר 277597 (רשימה-חדשות → 2 דק׳ → ווטסאפ, צמתים vip_277597_340100000001_1-3; 01/11)"
+  "previous_cycle": "w1512"
  },
  "meta": {
   "campaign": "120254624625430558",
   "adset": "",
   "ads": {},
-  "utm_campaign": "webinar1511"
+  "utm_campaign": "webinar3012"
  },
  "canva_deck": "",
- "deck_name": "חצי מליון לכל ילד 15/11",
- "sales_close": "2026-11-17 22:00",
+ "deck_name": "חצי מליון לכל ילד 30/12",
+ "sales_close": "2027-01-01 22:00",
  "offer_min": 77,
  "recording_close": "2026-10-26 22:00 (24 שעות מתום השידור; הדדליין של ההקלטה בלבד)",
  "post_webinar": {

@@ -148,7 +148,7 @@ def main():
         ids = []
         for e in emails:
             html_body = '<div dir="rtl" style="font-family:Arial;font-size:17px;line-height:1.7">' + e['body'].strip().replace('\n', '<br>') + '</div>'
-            c = post('/Campaigns', {'subject': e['subject'], 'body': html_body, 'toMembersByEmail': ['adinahirr@gmail.com']})
+            c = post('/Campaigns', {'subject': e['subject'], 'body': html_body, **({'toMembersByEmail': [os.environ['DRAFT_TO']]} if os.environ.get('DRAFT_TO') else {'toListsById': [int(new['smoove_list_id'])]})})
             ids.append(c.get('id')); print(f'   טיוטה {c.get("id")}: {e["subject"]}')
         new['smoove']['sequence_emails'] = ids
 

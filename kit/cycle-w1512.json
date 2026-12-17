@@ -1,0 +1,68 @@
+{
+ "code": "w1512",
+ "date": "2026-12-15",
+ "date_str": "15.12",
+ "day": "שלישי",
+ "time": "20:30",
+ "page_id": "webinar-1512",
+ "thanks_id": "thanks-1512",
+ "recording_id": "recording-1512",
+ "smoove_list_id": "1190525",
+ "smoove_list_key": "",
+ "smoove_list_name": "וובינר 15.12",
+ "zoom": "https://us06web.zoom.us/meeting/register/G-02qmWsRlm8zsflZ3VyNQ",
+ "zoom_meeting": "28/11: וובינר 15.12 בזום 86431392127, הרשמה G-02qmWsRlm8zsflZ3VyNQ (kit/out/w1512/zoom1512.json)",
+ "calendar_template": "https://academy.mominvest.co.il/r/webinar-cal",
+ "calendar_event_id": "",
+ "whatsapp_group": "https://academy.mominvest.co.il/r/webinar-group",
+ "smoove": {
+  "automation_scheduled": "277598 (Draft, 01/11; שכפול של 275984; 5 טריגרי תאריך קבוע על oqa4ggmbjmsf3qjd: 10.11 08:30→55685328 · 12.11 08:30→55685329 · 14.11 20:30→55685330 · 15.11 10:00→55685331 · 15.11 19:30→55685332; בלי צומת ווטסאפ 19:54)",
+  "automation_confirmation": "277597 (Draft, 01/11; שכפול של 275983; טריגר רשימה 1182020 oqa4ggmbemsf3qjd applyOn new → מייל 55685369; בלי ענף ווטסאפ)",
+  "confirmation_email": 55685369,
+  "sequence_emails": [
+   55685328,
+   55685329,
+   55685330,
+   55685331,
+   55685332
+  ],
+  "whatsapp_5min_template": "5min 13.10 (09:54) — תבנית 22760 webinar_5min_link, בלי תאריך, לינק /r/webinar-zoom; מפתח oja4idfgjmkbwqg בהקשר 277598, צומת 15.11 19:55 (vip_277598_340100000001_1/2; 01/11)",
+  "previous_cycle": "w2510",
+  "list_keys": {
+   "277597": "oqa4ggmbemsf3qjd",
+   "277598": "oqa4ggmbjmsf3qjd"
+  },
+  "whatsapp_welcome_message": "welcome 15.11 (20:00) — תבנית 22749 webinar_welcome, פרמטרים 15/11 + 20:00; מפתח oea4qdfgjmpbiqg בהקשר 277597 (רשימה-חדשות → 2 דק׳ → ווטסאפ, צמתים vip_277597_340100000001_1-3; 01/11)"
+ },
+ "meta": {
+  "campaign": "120254624625430558",
+  "adset": "",
+  "ads": {},
+  "utm_campaign": "webinar1511"
+ },
+ "canva_deck": "",
+ "deck_name": "חצי מליון לכל ילד 15/11",
+ "sales_close": "2026-11-17 22:00",
+ "offer_min": 77,
+ "recording_close": "2026-10-26 22:00 (24 שעות מתום השידור; הדדליין של ההקלטה בלבד)",
+ "post_webinar": {
+  "מה": "רצף 5 מיילים אחרי השידור, מייל אחד ביום, בלי סקרסיטי של 24 שעות",
+  "לוח": "25.10 אחרי השידור · 26.10 08:30 · 27.10 08:30 · 28.10 08:00 · 28.10 17:00",
+  "רשימה": "1176583, בניכוי רוכשות 1166676 + 1173306",
+  "סקריפטים": "kit/post-webinar/mails2510.json · push_drafts_2510.py · schedule_2510.py · kit/post_2510.py",
+  "סטטוס": "טיוטות בסמוב לעדי; לא מתוזמן ולא נשלח עד אישור"
+ },
+ "deadline_sweep": {
+  "הדדליין": "רביעי 28.10 20:00 — ההרשמה והבונוס. ההקלטה בלבד: 26.10 22:00",
+  "דפי הליווי": "livui index + kitzur — FIXED/UNTIL=2026-10-28T20:00:00+02:00, חי ואומת 15/10",
+  "פורטל": "webinar_kpi closes_at=2026-10-28 20:00, נפרס ב-Render (76580a0e)",
+  "מצגת DAHX4X2S0ZI": "שקפים 172/174/185 + הערות 174/184/185/189/190 — הכל 'עד רביעי 28.10 ב-20:00'. פתוח: מספר המקומות (15) על שקף 189 ובהערה",
+  "דף ההקלטה": "נשאר על 13.10 עד תום השידור — post_2510.py --yt <ID> --apply",
+  "סמוב": "אחרי השידור מתוזמנים 55632256, 55632257, 55645907, 55645908, 55645910 (20/10, אישור עדי; 24/10 שלושת האחרונים הוחלפו: ״נשארו מקומות אחרונים״ → ״המחזור האחרון לפני חופשת הלידה״); מייל לכל הרשימה 22.10 08:30 = 55632254; מתוזמנים רק 55623275 (20.10) ו-55632261 (22.10), בלי אזכור דדליין; מיילי החימום נקיים · מייל 'הזדמנות אחרונה' לכל הרשימה מוצ״ש 24.10 20:30 = 55645045 (3 עדויות, לינק webinar-mail-list2410; 23/10)"
+ },
+ "list_mails": {
+  "22.10 08:30": "55632254 (לינק webinar-mail-list2210)",
+  "24.10 20:30": "55645045 הזדמנות אחרונה, 3 צילומי עדויות (לינק webinar-mail-list2410); קבצים: post-webinar/mails_list2410.json, schedule_list2410.py, scheduled_list2410.json; גרסאות שנפסלו: v1-adi (2 עדויות), v2-yahav (שעון חורף)"
+ },
+ "note_2811": "cycle.json עודכן ל-15.12 (היה תקוע על 25.11, ואורי לא צירפה לינק יומן). גיבוי: cycle.json.bak-2811"
+}
