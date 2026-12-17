@@ -62,6 +62,9 @@ def main():
     ap.add_argument('--zoom'); ap.add_argument('--cal'); ap.add_argument('--wa'); ap.add_argument('--list-id', help='רשימת סמוב שכבר נפתחה (במקום לפתוח חדשה)')
     ap.add_argument('--apply', action='store_true'); ap.add_argument('--smoove', action='store_true'); ap.add_argument('--portal', action='store_true')
     a = ap.parse_args()
+    # עדי 15/12/2026: בלי טופס הרשמה של זום (חתך חצי מהנכנסות). רק קישור כניסה ישיר מ-zoom_meeting.py.
+    if a.zoom and '/meeting/register' in a.zoom:
+        sys.exit('⛔ זה קישור הרשמה של זום. ליצור פגישה עם zoom_meeting.py ולהעביר את join_url (‎/j/...)')
 
     old = load_cycle()
     d = datetime.date.fromisoformat(a.date)

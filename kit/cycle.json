@@ -1,20 +1,20 @@
 {
- "code": "w1511",
- "date": "2026-11-15",
- "date_str": "15.11",
- "day": "ראשון",
- "time": "20:00",
- "page_id": "webinar-1511",
- "thanks_id": "thanks-1511",
- "recording_id": "recording-1511",
- "smoove_list_id": "1182020",
+ "code": "w1512",
+ "date": "2026-12-15",
+ "date_str": "15.12",
+ "day": "שלישי",
+ "time": "20:30",
+ "page_id": "webinar-1512",
+ "thanks_id": "thanks-1512",
+ "recording_id": "recording-1512",
+ "smoove_list_id": "1190525",
  "smoove_list_key": "",
- "smoove_list_name": "וובינר חצי מליון לכל ילד 15/11/26",
- "zoom": "https://academy.mominvest.co.il/r/webinar-zoom",
- "zoom_meeting": "05/11: הוובינר עבר ל-webi-web — https://v.webi-web.com/invite/NEFN35 (כל /r/webinar-zoom* + אירוע היומן i34226… מצביעים לשם). הזום 86836518348 כבר לא בשימוש.",
- "calendar_template": "https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=aTM0MjI2aTIyZWFkZzkxZm1jMDl1Y2RxNWMgYWRpbmFoaXJyQG0&tmsrc=adinahirr%40gmail.com",
+ "smoove_list_name": "וובינר 15.12",
+ "zoom": "https://us06web.zoom.us/meeting/register/G-02qmWsRlm8zsflZ3VyNQ",
+ "zoom_meeting": "28/11: וובינר 15.12 בזום 86431392127, הרשמה G-02qmWsRlm8zsflZ3VyNQ (kit/out/w1512/zoom1512.json)",
+ "calendar_template": "https://academy.mominvest.co.il/r/webinar-cal",
  "calendar_event_id": "",
- "whatsapp_group": "https://chat.whatsapp.com/C8oD5UUjiyzJLFqw2WHe2k",
+ "whatsapp_group": "https://academy.mominvest.co.il/r/webinar-group",
  "smoove": {
   "automation_scheduled": "277598 (Draft, 01/11; שכפול של 275984; 5 טריגרי תאריך קבוע על oqa4ggmbjmsf3qjd: 10.11 08:30→55685328 · 12.11 08:30→55685329 · 14.11 20:30→55685330 · 15.11 10:00→55685331 · 15.11 19:30→55685332; בלי צומת ווטסאפ 19:54)",
   "automation_confirmation": "277597 (Draft, 01/11; שכפול של 275983; טריגר רשימה 1182020 oqa4ggmbemsf3qjd applyOn new → מייל 55685369; בלי ענף ווטסאפ)",
@@ -63,5 +63,6 @@
  "list_mails": {
   "22.10 08:30": "55632254 (לינק webinar-mail-list2210)",
   "24.10 20:30": "55645045 הזדמנות אחרונה, 3 צילומי עדויות (לינק webinar-mail-list2410); קבצים: post-webinar/mails_list2410.json, schedule_list2410.py, scheduled_list2410.json; גרסאות שנפסלו: v1-adi (2 עדויות), v2-yahav (שעון חורף)"
- }
+ },
+ "note_2811": "cycle.json עודכן ל-15.12 (היה תקוע על 25.11, ואורי לא צירפה לינק יומן). גיבוי: cycle.json.bak-2811"
 }
